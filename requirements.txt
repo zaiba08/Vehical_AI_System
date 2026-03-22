@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pillow
+torch
+torchvision
+transformers
+scikit-learn
+pandas
+python-multipart
